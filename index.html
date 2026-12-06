@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Information Portal</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif}
+html{scroll-behavior:smooth}
+body{background-color:#f4f7fb;color:#1e293b;line-height:1.6}
+header{background-color:#0f2a4a;color:#fff;padding:15px 0;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.container{width:90%;max-width:1100px;margin:0 auto}
+.nav-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:1.3rem;font-weight:700;color:#fff;text-decoration:none}
+nav ul{list-style:none;display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#dbeafe;text-decoration:none;font-size:.95rem;font-weight:500;transition:color .2s}
+nav a:hover{color:#fff;text-decoration:underline}
+.hero{background:linear-gradient(135deg,#0f2a4a,#1d4ed8);color:#fff;text-align:center;padding:60px 20px}
+.hero h1{font-size:2.3rem;margin-bottom:10px}
+.hero p{font-size:1.05rem;color:#e0ecff;max-width:600px;margin:0 auto 24px}
+.stats{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.stat-box{background-color:rgba(255,255,255,.14);padding:14px 24px;border-radius:10px;min-width:150px}
+.stat-box h3{font-size:1.5rem}
+.stat-box span{font-size:.85rem;color:#dbeafe}
+section{padding:45px 0}
+h2.section-title{color:#0f2a4a;font-size:1.6rem;margin-bottom:20px;border-left:4px solid #1d4ed8;padding-left:12px}
+.card{background-color:#fff;border-radius:12px;padding:24px;box-shadow:0 4px 12px rgba(15,42,74,.07);border:1px solid #e2e8f0}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.profile-box{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.avatar{width:90px;height:90px;border-radius:50%;background-color:#dbeafe;color:#0f2a4a;display:flex;align-items:center;justify-content:center;font-size:2.2rem;font-weight:700;border:3px solid #1d4ed8}
+.profile-details p{margin-bottom:4px;font-size:.96rem}
+.attendance-item{margin-bottom:14px}
+.attendance-header{display:flex;justify-content:space-between;font-weight:600;font-size:.92rem;margin-bottom:5px}
+.bar{width:100%;height:10px;background-color:#e2e8f0;border-radius:8px;overflow:hidden}
+.fill{height:100%;background-color:#1d4ed8;border-radius:8px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{border:1px solid #cbd5e1;padding:10px 12px;text-align:left}
+th{background-color:#0f2a4a;color:#fff}
+tr:nth-child(even){background-color:#f8fafc}
+.pass-badge{background-color:#dcfce7;color:#166534;padding:3px 10px;border-radius:12px;font-size:.8rem;font-weight:700}
+.notice{border-left:4px solid #1d4ed8;padding:16px;background-color:#fff;border-radius:8px;box-shadow:0 2px 8px rgba(15,42,74,.06)}
+.notice small{color:#1d4ed8;font-weight:700}
+.notice h4{margin:5px 0;color:#0f2a4a}
+.form-group{margin-bottom:14px}
+label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#0f2a4a}
+input,select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:.95rem}
+input:focus,select:focus{outline:2px solid #1d4ed8;border-color:#1d4ed8}
+.btn{background-color:#1d4ed8;color:#fff;border:none;padding:10px 22px;border-radius:8px;font-size:.95rem;font-weight:600;cursor:pointer;transition:background-color .2s}
+.btn:hover{background-color:#1e40af}
+.msg{margin-top:12px;font-weight:600;font-size:.92rem}
+footer{background-color:#0f2a4a;color:#cbd5e1;text-align:center;padding:20px;margin-top:30px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="container nav-bar"><a href="#home" class="logo">🎓 Student Portal</a>
+<nav><ul><li><a href="#profile">Profile</a></li><li><a href="#attendance">Attendance</a></li><li><a href="#results">Results</a></li><li><a href="#notices">Notices</a></li><li><a href="#register">Register</a></li></ul></nav></div></header>
+<div class="hero" id="home"><div class="container"><h1>Student Information Portal</h1>
+<p>Your Academic Life, All in One Place. View your profile, attendance, results, and college notices.</p>
+<div class="stats"><div class="stat-box"><h3>90%</h3><span>Overall Attendance</span></div><div class="stat-box"><h3>8.85</h3><span>Current SGPA</span></div><div class="stat-box"><h3>6</h3><span>Subjects</span></div></div></div></div>
+<main class="container">
+<section id="profile"><h2 class="section-title">Student Profile</h2>
+<div class="card profile-box"><div class="avatar">AS</div><div class="profile-details"><h3>Ananya Sharma (Demo Student)</h3>
+<p><strong>Roll Number:</strong> 26CSE1042</p><p><strong>Course:</strong> B.Tech 1st Year – Computer Science &amp; Engineering</p><p><strong>Email:</strong> ananya.sharma@democollege.edu</p><p><strong>Mentor:</strong> Dr. R. K. Verma</p></div></div></section>
+<section id="attendance"><div class="grid-2">
+<div><h2 class="section-title">Attendance</h2><div class="card">
+<div class="attendance-item"><div class="attendance-header"><span>Web Technologies</span><span>94%</span></div><div class="bar"><div class="fill" style="width: 94%;"></div></div></div>
+<div class="attendance-item"><div class="attendance-header"><span>C Programming</span><span>91%</span></div><div class="bar"><div class="fill" style="width: 91%;"></div></div></div>
+<div class="attendance-item"><div class="attendance-header"><span>Engineering Mathematics</span><span>86%</span></div><div class="bar"><div class="fill" style="width: 86%;"></div></div></div>
+<div class="attendance-item"><div class="attendance-header"><span>Applied Physics</span><span>88%</span></div><div class="bar"><div class="fill" style="width: 88%;"></div></div></div>
+</div></div>
+<div id="notices"><h2 class="section-title">College Notices</h2><div class="grid-2" style="grid-template-columns: 1fr;">
+<div class="notice"><small>05 Dec 2026</small><h4>Mid-II Exams Start 18 Dec</h4><p>Collect your hall tickets from the department office before 16 Dec.</p></div>
+<div class="notice"><small>03 Dec 2026</small><h4>Web Lab Mini-Project Submission</h4><p>Submit your HTML &amp; CSS portal project in Lab 2 by 15 Dec.</p></div>
+</div></div></div></section>
+<section id="results"><h2 class="section-title">Examination Results</h2><div class="card table-wrap"><table>
+<thead><tr><th>Code</th><th>Subject</th><th>Marks (100)</th><th>Grade</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>CS101</td><td>Web Technologies</td><td>93</td><td>O</td><td><span class="pass-badge">PASS</span></td></tr>
+<tr><td>CS102</td><td>C Programming</td><td>88</td><td>A+</td><td><span class="pass-badge">PASS</span></td></tr>
+<tr><td>MA101</td><td>Engineering Mathematics</td><td>84</td><td>A+</td><td><span class="pass-badge">PASS</span></td></tr>
+<tr><td>PH101</td><td>Applied Physics</td><td>79</td><td>A</td><td><span class="pass-badge">PASS</span></td></tr>
+</tbody></table></div></section>
+<section id="register"><h2 class="section-title">Student Registration</h2>
+<form class="card" id="regForm"><div class="grid-2">
+<div class="form-group"><label for="name">Full Name</label><input type="text" id="name" placeholder="Enter your full name" required></div>
+<div class="form-group"><label for="roll">Roll Number</label><input type="text" id="roll" placeholder="e.g., 26CSE1050" required></div>
+<div class="form-group"><label for="email">Email Address</label><input type="email" id="email" placeholder="student@college.edu" required></div>
+<div class="form-group"><label for="branch">Branch</label><select id="branch" required><option value="">-- Select Branch --</option><option value="CSE">CSE</option><option value="ECE">ECE</option><option value="EEE">EEE</option><option value="MECH">MECH</option></select></div>
+</div><button type="submit" class="btn">Submit Registration</button><p class="msg" id="formMsg"></p></form></section>
+</main>
+<footer><p>&copy; 2026 Student Information Portal | Sample data for demonstration only.</p></footer>
+<script>
+const form = document.getElementById("regForm");
+const msg = document.getElementById("formMsg");
+form.addEventListener("submit", function (e) {
+  e.preventDefault();
+  const name = document.getElementById("name").value.trim();
+  const roll = document.getElementById("roll").value.trim();
+  const branch = document.getElementById("branch").value;
+  msg.style.color = "#15803d";
+  msg.textContent = "Registration successful for " + name + " (" + roll + " - " + branch + ")!";
+  form.reset();
+});
+</script>
+</body>
+</html>
